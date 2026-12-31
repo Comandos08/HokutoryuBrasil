@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hokutoryu Brasil</title>
+<meta name="description" content="Hokutoryu Ju-Jutsu no Brasil: defesa pessoal criada na Finlândia por Soke Auvo Niiniketo. Conheça o estilo, as faixas e como treinar no Rio de Janeiro.">
+<link rel="canonical" href="https://hokutoryu.com.br/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hokutoryu Brasil">
+<meta property="og:description" content="Hokutoryu Ju-Jutsu no Brasil: defesa pessoal criada na Finlândia por Soke Auvo Niiniketo. Conheça o estilo, as faixas e como treinar no Rio de Janeiro.">
+<meta property="og:url" content="https://hokutoryu.com.br/">
+<meta property="og:image" content="https://hokutoryu.com.br/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+<style>
+@property --sky2{syntax:"<color>";inherits:true;initial-value:#fffaf4}
+@property --sky3{syntax:"<color>";inherits:true;initial-value:#fff4f0}
+@property --sky{syntax:"<color>";inherits:true;initial-value:#fef5f0}
+@property --haze{syntax:"<color>";inherits:true;initial-value:#fff6ef}
+@property --fg{syntax:"<color>";inherits:true;initial-value:#150d0d}
+@property --tint{syntax:"<color>";inherits:true;initial-value:#ffffff9e}
+@property --edge{syntax:"<color>";inherits:true;initial-value:#ffffff59}
+@property --lite{syntax:"<color>";inherits:true;initial-value:#ffffffe6}
+@property --accent{syntax:"<color>";inherits:true;initial-value:#b10f1a}
+@property --btn{syntax:"<color>";inherits:true;initial-value:#a50d18d9}
+@property --btnfg{syntax:"<color>";inherits:true;initial-value:#ffffff}
+@property --paper{syntax:"<color>";inherits:true;initial-value:#ffffff}
+@property --alt{syntax:"<color>";inherits:true;initial-value:#efefef}
+@property --hot{syntax:"<color>";inherits:true;initial-value:#b10f1a}
+@property --page{syntax:"<color>";inherits:true;initial-value:#150d0d}
+@property --soft{syntax:"<color>";inherits:true;initial-value:#4f4f4f}
+@property --rule{syntax:"<color>";inherits:true;initial-value:#150d0d}
+@property --chip{syntax:"<color>";inherits:true;initial-value:#ffffff80}
+:root{--ink:#150d0d;transition:--sky2 1.6s,--sky3 1.6s,--sky 1.6s,--haze 1.6s,--fg 1.6s,--tint 1.6s,--edge 1.6s,--lite 1.6s,--accent 1.6s,--btn 1.6s,--btnfg 1.6s,--paper 1.6s,--alt 1.6s,--hot 1.6s,--page 1.6s,--soft 1.6s,--rule 1.6s,--chip 1.6s}
+/* Fases do dia no Rio. De dia: texto escuro e vidro claro. À noite: texto branco, vidro escuro e um só destaque, o âmbar das luzes da foto. */
+.manha{--sky:#fdf5eb;--sky2:#e6dfd7;--sky3:#c0cccc;--haze:#fdf3e8;--tint:#ffffffbf}
+.entardecer{--sky:#f4bc7f;--sky2:#f9e5c9;--sky3:#f4c28a;--haze:#fbd9ae;--tint:#fff6eab8;--accent:#9c0c16}
+.noite{--sky:#555368;--sky2:#59586f;--sky3:#5b5a68;--haze:#262a40;--fg:#ffffff;--tint:#0d1322b3;--edge:#ffffff33;--lite:#ffffff99;--accent:#eaae1e;--btn:#eaae1ee6;--btnfg:#150d0d;--paper:#10141f;--alt:#171c2b;--hot:#1e2437;--page:#0a0d16;--soft:#b6bccb;--rule:#eaae1e;--chip:#0d132299}
+/* Tamanhos: 72 principal (48 no celular), 28 títulos, 16 texto, 13 detalhes. Pesos: 400, 600, 800. */
+/* Grade de 8. Conteúdo até 1208, centralizado; margem lateral mínima de 40, 24 no celular (modelo luizfelipevillar.com). */
+*,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--fg);color-scheme:light;font:16px/24px Inter,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Inter,Arial,sans-serif;font-weight:800;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h2{font-size:28px;line-height:32px}h3{font-size:16px;line-height:24px;letter-spacing:0}
+p{margin:0;max-width:640px}.nb{white-space:nowrap}
+ul,ol{list-style:none;margin:0;padding:0}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.in{max-width:1288px;margin-inline:auto;padding-inline:40px}
+.band{padding-block:88px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px 56px}
+.btn{display:inline-flex;align-items:center;height:56px;padding:0 24px;font-weight:600;text-decoration:none}
+/* Vidro: --tint é a cor translúcida; a luz mais forte fica só no topo */
+.glass{background:var(--tint);-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6);border:1px solid var(--edge);box-shadow:inset 0 1px var(--lite),0 16px 40px #150d0d2e}
+@media(prefers-reduced-transparency:reduce){:root{--tint:#fff}.noite{--tint:#0d1322}}
+html:not(.pt) span[lang=pt],html:not(.en) span[lang=en],html:not(.es) span[lang=es]{display:none!important}
+@media(max-width:700px){.in{padding-inline:24px}.band{padding-block:56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<script>
+// Hora do Rio de Janeiro (UTC-3) e nascer/pôr do sol calculados para a data de hoje.
+const Dia={
+  sol(ms){const d=new Date(ms-108e5),N=(Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate())-Date.UTC(d.getUTCFullYear(),0,0))/864e5,R=Math.PI/180,
+    B=2*Math.PI*(N-81)/364,eot=9.87*Math.sin(2*B)-7.53*Math.cos(B)-1.5*Math.sin(B),dec=-23.44*R*Math.cos(2*Math.PI*(N+10)/365),lat=-22.91*R,
+    H=Math.acos((Math.sin(-.833*R)-Math.sin(lat)*Math.sin(dec))/(Math.cos(lat)*Math.cos(dec)))/R*4;
+    const m=720-(4*(-43.2+45)+eot);
+    return{nasce:m-H,poe:m+H,agora:d.getUTCHours()*60+d.getUTCMinutes()}},
+  fase(ms){const{nasce,poe,agora}=this.sol(ms);return agora<nasce||agora>=poe?'noite':agora<nasce+150?'manha':agora>=poe-90?'entardecer':'dia'},
+  fases:['manha','dia','entardecer','noite'],
+  aplica(f){document.documentElement.classList.remove(...this.fases);document.documentElement.classList.add(f)}
+};
+Dia.aplica(Dia.fase(Date.now()));
+</script>
+<style>
+header{position:sticky;top:0;z-index:5;color:var(--fg);transition:background .2s}
+.solid header{background:var(--ink);color:#fff}
+header .in{display:flex;align-items:center;gap:24px;height:64px}
+.name{margin-right:auto;align-self:flex-start;padding-top:8px}
+.name img{display:block;width:auto;height:72px;transition:height .2s}@media(max-width:600px){.name img{height:56px}}.solid .name img{height:48px}
+nav{display:flex;gap:24px}nav a{text-decoration:none;font-weight:400;line-height:32px;padding-block:16px}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.lang{position:relative}.lang button{font:400 16px/24px Inter,Arial,sans-serif;background:none;color:inherit;border:1px solid transparent;cursor:pointer}
+.lang svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+#b-lang{width:48px;height:48px;padding:0;display:grid;place-items:center;margin-right:-12px}
+#m-lang{position:absolute;right:0;top:56px;width:184px;padding:8px;background:var(--paper);color:var(--fg);border:1px solid var(--edge);box-shadow:0 16px 40px #150d0d59}
+#m-lang button{display:flex;align-items:center;justify-content:space-between;width:100%;height:48px;padding:0 16px}
+#m-lang button:hover{background:color-mix(in srgb,currentColor 9%,transparent)}
+#m-lang svg{color:var(--accent);visibility:hidden}#m-lang [aria-checked=true]{font-weight:600}#m-lang [aria-checked=true] svg{visibility:visible}
+@media(max-width:860px){nav{display:none}}
+</style>
+<header><div class="in">
+<a class="name" href="#inicio"><img src="logo.webp" width="637" height="336" alt="Hokutoryu Brasil"></a>
+<nav>
+<a href="#estilo"><span lang="pt">O estilo</span><span lang="en">The style</span><span lang="es">El estilo</span></a>
+<a href="#soke">Soke</a>
+<a href="#faixas"><span lang="pt">Graduação</span><span lang="en">Grades</span><span lang="es">Grados</span></a>
+<a href="#brasil"><span lang="pt">No Brasil</span><span lang="en">In Brazil</span><span lang="es">En Brasil</span></a>
+<a href="#treinar"><span lang="pt">Treinar</span><span lang="en">Train</span><span lang="es">Entrenar</span></a>
+</nav>
+<div class="lang"><button id="b-lang" aria-haspopup="true" aria-expanded="false" aria-controls="m-lang" aria-label="Idioma: Português"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12C8 18 12 22 12 22C12 22 16 18 16 12C16 6 12 2 12 2C12 2 8 6 8 12Z"/><path d="M21 15H3"/><path d="M21 9H3"/></svg></button><div id="m-lang" role="menu" hidden><button role="menuitemradio" data-l="pt" lang="pt">Português<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 14L8.5 17.5L19 6.5"/></svg></button><button role="menuitemradio" data-l="es" lang="es">Español<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 14L8.5 17.5L19 6.5"/></svg></button><button role="menuitemradio" data-l="en" lang="en">English<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 14L8.5 17.5L19 6.5"/></svg></button></div></div>
+</div></header>
+
+<style>
+/* --base: distância do pé da tela até o pé do Pão de Açúcar, onde começa o cartão */
+.hero{--base:216px;--ah:round(up,max(100svh,464px + 27.3vw),8px);--eu:min(38vw,600px);position:relative;margin-top:-64px;background:var(--sky);overflow:hidden}
+.pic{position:absolute;left:-30vw;top:calc(100% - var(--base) - 52vw);width:130vw;aspect-ratio:3/2}
+/* uma só foto do Rio, em quatro iluminações: tudo fica no mesmo lugar e só a luz muda */
+.pic img{position:absolute;inset:0;width:100%;height:100%;opacity:0;visibility:hidden;object-fit:cover;transform-origin:62% 45%;animation:zoom 45s ease-in-out infinite alternate;transition:opacity 1.6s ease-in-out,visibility 0s 1.6s}
+.manha .f-manha,.dia .f-dia,.entardecer .f-entardecer,.noite .f-noite{opacity:1;visibility:visible;transition-delay:0s}
+@keyframes zoom{to{transform:scale(1.06)}}
+.sky,.corner{position:absolute;inset:0 0 auto;pointer-events:none}
+.sky{height:max(0px,calc(100% - var(--base) - 40vw));background:linear-gradient(90deg,var(--sky),var(--sky2),var(--sky3));-webkit-mask:linear-gradient(#000 60%,#0000);mask:linear-gradient(#000 60%,#0000)}
+.corner{width:min(100%,1100px);height:400px;opacity:.9;background:linear-gradient(100deg,var(--haze) 45%,transparent 85%);-webkit-mask:linear-gradient(#000 55%,#0000);mask:linear-gradient(#000 55%,#0000)}
+.hero .in{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:32px;min-height:var(--ah);padding-block:104px 40px}
+h1{font-size:72px;line-height:72px;letter-spacing:-.04em;max-width:10.5em}
+.card{padding:23px;display:flex;gap:32px;align-items:center}
+/* retrato apoiado na caixa, alinhado pela direita com o botão; o vidro cobre o que passa da borda */
+.base{position:relative}.base .card{position:relative}
+.eu{position:absolute;right:24px;bottom:100%;width:var(--eu);height:auto;transform:translateY(22.8%);transition:filter 1.6s}
+.noite .eu{filter:brightness(.86)}
+.pais{display:block}
+/* no computador, o topo das letras acompanha o topo do retrato */
+@media(min-width:1101px){.corner{height:calc(var(--ah) - var(--base) - var(--eu)*.6)}.hero h1{margin-top:calc(var(--ah) - var(--base) - var(--eu)*.9687 - 104px - 10px)}}
+.facts{flex:1;display:grid;grid-template-columns:1.5fr 1fr 1fr;grid-auto-rows:1fr;gap:24px}
+.facts li{display:grid;gap:8px;align-content:start}
+.facts li:first-child{font-weight:600}.facts small{display:block;margin-top:8px;font-size:13px;line-height:16px;font-weight:400}
+@media(min-width:1101px){.card{min-height:176px}}
+.facts svg{width:24px;height:24px;fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.card .btn{background:var(--btn);flex:none;justify-content:center;color:var(--btnfg);box-shadow:inset 0 1px #ffffffb3}
+.card .btn:hover{filter:brightness(1.12)}
+.noite .corner{opacity:1;-webkit-mask:linear-gradient(#000 70%,#0000);mask:linear-gradient(#000 70%,#0000)}
+@media(max-width:1100px){.eu{width:336px}.hero{--base:360px}.pic{top:auto;bottom:0;left:auto;right:0;width:1448px}.sky{height:0}.hero .in{min-height:960px}.card{flex-direction:column;align-items:stretch;gap:24px}.facts{grid-template-columns:1fr;grid-auto-rows:auto;gap:16px}.facts li{grid-template-columns:24px 1fr;gap:16px}}
+@media(max-width:600px){.eu{width:304px;right:16px}h1{font-size:48px;line-height:48px}.pic{right:auto;left:50%;width:1800px;margin-left:-1216px}.corner{height:296px}.noite .corner{background:linear-gradient(100deg,var(--haze) 45%,color-mix(in srgb,var(--haze) 72%,transparent))}.hero .in{min-height:1104px;padding-block:88px 24px}.card{padding:15px;gap:16px}.facts{grid-template-columns:1fr;gap:16px}}
+@media(max-width:350px){.pic{width:2104px;margin-left:-1390px}.eu{width:264px}.hero .in{min-height:1304px}}
+</style>
+<section class="hero" id="inicio">
+<div class="pic"><img class="f-dia" data-src="rio.jpg" alt="Vista aérea do Rio de Janeiro, com o Pão de Açúcar e a baía. Aerial view of Rio de Janeiro, with Sugarloaf Mountain and the bay."><img class="f-manha" data-src="manha.jpg" alt="Vista aérea do Rio de Janeiro, com o Pão de Açúcar e a baía. Aerial view of Rio de Janeiro, with Sugarloaf Mountain and the bay."><img class="f-entardecer" data-src="entardecer.jpg" alt="Vista aérea do Rio de Janeiro, com o Pão de Açúcar e a baía. Aerial view of Rio de Janeiro, with Sugarloaf Mountain and the bay."><img class="f-noite" data-src="noite.jpg" alt="Vista aérea do Rio de Janeiro, com o Pão de Açúcar e a baía. Aerial view of Rio de Janeiro, with Sugarloaf Mountain and the bay."></div>
+<div class="sky"></div><div class="corner"></div>
+<div class="in">
+<h1>Hokutoryu <span class="nb">Ju-Jutsu</span> <span class="pais"><span lang="pt">Brasil</span><span lang="en">Brazil</span><span lang="es">Brasil</span></span></h1>
+<div class="base"><img class="eu" src="villar.webp" width="864" height="1084" alt="Luiz Felipe Villar em guarda, de quimono branco com o emblema do Hokutoryu. Luiz Felipe Villar on guard, in a white uniform with the Hokutoryu badge."><div class="card glass"><!-- ícones: Hugeicons Free, stroke rounded, licença MIT -->
+<ul class="facts">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4C15.93 4 16.395 4 16.7765 4.10222C17.8117 4.37962 18.6204 5.18827 18.8978 6.22354C19 6.60504 19 7.07003 19 8V16C19 18.8284 19 20.2426 18.1213 21.1213C17.2426 22 15.8284 22 13 22H11C8.17157 22 6.75736 22 5.87868 21.1213C5 20.2426 5 18.8284 5 16V10C5 7.17157 5 5.75736 5.87868 4.87868C6.75736 4 8.17157 4 11 4"/><path d="M10 8H14"/><path d="M12 8L16 2M9.33333 4L8 2"/><path d="M14.5 14.5C14.5 13.1193 13.3807 12 12 12C10.6193 12 9.5 13.1193 9.5 14.5C9.5 15.8807 10.6193 17 12 17C13.3807 17 14.5 15.8807 14.5 14.5Z"/><path d="M7.02466 21.5C7.27552 18.9733 9.4073 17 12 17C14.5926 17 16.7244 18.9733 16.9753 21.5"/></svg><span><span lang="pt">Luiz Felipe Villar é o representante oficial da Hokutoryu no Brasil.</span><span lang="en">Luiz Felipe Villar is the official representative of Hokutoryu in Brazil.</span><span lang="es">Luiz Felipe Villar es el representante oficial de Hokutoryu en Brasil.</span><small>Soke Auvo Niiniketo</small></span></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 13.7821V11.5M6.6 13.7821C6.6 14.7644 5.79411 15.5607 4.8 15.5607C3.80589 15.5607 3 14.7644 3 13.7821V13C3 9.25027 3 7.3754 3.95491 6.06107C4.26331 5.6366 4.6366 5.26331 5.06107 4.95491C6.3754 4 8.25027 4 12 4C15.7497 4 17.6246 4 18.9389 4.95491C19.3634 5.26331 19.7367 5.6366 20.0451 6.06107C21 7.3754 21 9.26015 21 13.0296C21 14.5561 21 15.3193 20.8431 15.9483C20.3627 17.8739 18.8411 19.3774 16.8923 19.8521C16.4854 19.9512 15.7827 19.9869 14.9252 19.9998C14.0788 19.9998 13.35 20.0759 13.35 18.9998C13.35 17.9839 13.6769 16.8946 14.925 16.8946H15.6M6.6 13.7821V15.116C6.6 16.0983 7.40589 16.8946 8.4 16.8946C9.39411 16.8946 10.2 16.0983 10.2 15.116M10.2 15.116V11.1143M10.2 15.116V15.9123C10.2 16.8946 11.0059 17.6909 12 17.6909C12.9941 17.6909 13.8 16.8946 13.8 15.9123V15.116M17.4 11.5V15.116C17.4 16.0983 16.5941 16.8946 15.6 16.8946M13.8 15.116V11.1143M13.8 15.116C13.8 16.0983 14.6059 16.8946 15.6 16.8946"/></svg><span><span lang="pt">Formação de professores em andamento</span><span lang="en">Instructor training under way</span><span lang="es">Formación de profesores en curso</span></span></li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10.5V9.71749C22 7.77787 22 6.80807 21.4142 6.2055C20.8284 5.60294 19.8856 5.60294 18 5.60294H15.9214C15.004 5.60294 14.9964 5.60116 14.1715 5.18834L10.8399 3.52114C9.44884 2.82504 8.75332 2.47699 8.01238 2.50118C7.27143 2.52537 6.59877 2.91808 5.25345 3.70351L4.02558 4.42037C3.03739 4.99729 2.54329 5.28576 2.27164 5.76564C2 6.24553 2 6.82993 2 7.99873V16.2157C2 17.7514 2 18.5193 2.34226 18.9467C2.57001 19.231 2.88916 19.4222 3.242 19.4856C3.77226 19.5808 4.42148 19.2018 5.71987 18.4437C6.60156 17.929 7.45011 17.3944 8.50487 17.5394C9.38869 17.6608 10.21 18.2185 11 18.6138"/><path d="M8 2.5L8 17.5"/><path d="M15 5.5V9.5"/><path d="M17.5 12C19.9353 12 22 14.0165 22 16.4629C22 18.9482 19.9017 20.6924 17.9635 21.8783C17.8223 21.9581 17.6625 22 17.5 22C17.3375 22 17.1777 21.9581 17.0365 21.8783C15.1019 20.6808 13 18.9568 13 16.4629C13 14.0165 15.0647 12 17.5 12Z"/><path d="M17.625 16.5H17.5M17.75 16.5C17.75 16.6381 17.6381 16.75 17.5 16.75C17.3619 16.75 17.25 16.6381 17.25 16.5C17.25 16.3619 17.3619 16.25 17.5 16.25C17.6381 16.25 17.75 16.3619 17.75 16.5Z"/></svg><span><span lang="pt">Aulas no Rio de Janeiro</span><span lang="en">Classes in Rio de Janeiro</span><span lang="es">Clases en Río de Janeiro</span></span></li>
+</ul>
+<a class="btn glass" href="#treinar"><span lang="pt">Quero Treinar Ju-Jutsu</span><span lang="en">Train Ju-Jutsu with us</span><span lang="es">Quiero Entrenar Ju-Jutsu</span></a></div></div>
+</div>
+</section>
+
+<style>
+#estilo{background:var(--page);color:#fff}
+#estilo .two{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 56px}#estilo h2{grid-column:1/-1}#estilo .two>div{display:grid;gap:16px;align-content:start}
+@media(max-width:760px){#estilo .two{grid-template-columns:minmax(0,1fr)}}
+.tech{display:grid;align-content:start;font-weight:600}
+.tech li{display:flex;align-items:flex-start;min-height:56px;padding:16px 0;box-shadow:inset 0 -1px #5a4444}.tech li:first-child{min-height:40px;padding-top:0}
+.video{grid-column:1/-1;margin:32px 0 0}.video a{position:relative;display:block;aspect-ratio:1208/536;overflow:hidden;color:#fff}
+.video img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 88%;transition:transform .8s ease}.video a:hover img,.video a:focus-visible img{transform:scale(1.03)}
+.play{position:absolute;inset:0;margin:auto;width:88px;height:88px;filter:drop-shadow(0 2px 12px #150d0dcc);transition:transform .2s}.video a:hover .play{transform:scale(1.08)}
+.play svg{display:block;width:100%;height:100%;fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.play path{fill:#fff;stroke:none}
+.so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#cine{width:min(1208px,100vw - 48px,(100dvh - 176px)*16/9);max-width:none;max-height:none;margin:auto;padding:0;border:0;background:none;overflow:visible;color:#fff}#cine::backdrop{background:#150d0de6}
+#cine-v{aspect-ratio:16/9;background:#000;box-shadow:0 16px 56px #000}#cine iframe{display:block;width:100%;height:100%;border:0}
+#cine-x{position:absolute;right:0;top:-64px;width:48px;height:48px;padding:0;display:grid;place-items:center;color:#fff;background:#ffffff29;border-color:#ffffff59;cursor:pointer}#cine-x svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+html:has(#cine[open]){overflow:hidden}
+@media(max-width:760px){.video{margin-top:8px}.video img{object-position:50% 100%}.play{width:48px;height:48px}}
+@media(prefers-reduced-motion:reduce){.video img,.play{transition:none;transform:none!important}}
+</style>
+<section class="band" id="estilo"><div class="in two">
+<h2><span lang="pt">Tradição japonesa para situações reais</span><span lang="en">Japanese tradition for real situations</span><span lang="es">Tradición japonesa para situaciones reales</span></h2>
+<div>
+<p><span lang="pt">Hokutoryu Ju-Jutsu é o sistema de defesa pessoal criado na Finlândia por Soke Auvo Niiniketo.</span><span lang="en">Hokutoryu Ju-Jutsu is the self-defence system created in Finland by Soke Auvo Niiniketo.</span><span lang="es">Hokutoryu Ju-Jutsu es el sistema de defensa personal creado en Finlandia por Soke Auvo Niiniketo.</span></p>
+<p><span lang="pt">Hokutoryu significa estilo da estrela do norte, e o nome em japonês homenageia o país onde o <span class="nb">ju-jutsu</span> nasceu. Hokuto é também como o Japão chama as sete estrelas da Ursa Maior, que apontam para o norte. No Rio, elas surgem baixas no horizonte nas noites de outono.</span><span lang="en">Hokutoryu means northern star style, and its Japanese name honours the country where <span class="nb">ju-jutsu</span> was born. Hokuto is also what Japan calls the seven stars of the Big Dipper, which point north. In Rio they appear low on the horizon on autumn nights (April and May).</span><span lang="es">Hokutoryu significa estilo de la estrella del norte, y su nombre japonés rinde homenaje al país donde nació el <span class="nb">ju-jutsu</span>. Hokuto es también como se llama en Japón a las siete estrellas de la Osa Mayor, que apuntan al norte. En Río aparecen bajas en el horizonte en las noches de otoño (abril y mayo).</span></p>
+<p><span lang="pt">O estilo parte de um sistema de combate tradicional japonês, adaptado à sociedade de hoje. O treino trabalha o tempo certo de defender e atacar, além de quedas e preparo físico, e há também competição de contato pleno. Homens, mulheres e crianças praticam, assim como policiais, militares e profissionais de segurança.</span><span lang="en">The style is rooted in a traditional Japanese combat system, adapted to today’s society. Training develops the right timing in defence and attack, along with break falls and fitness, and there is also full-contact competition. Men, women and children practise it, as do police, military and security professionals.</span><span lang="es">El estilo parte de un sistema de combate tradicional japonés, adaptado a la sociedad de hoy. El entrenamiento trabaja el momento justo para defender y atacar, además de caídas y preparación física, y también hay competición de contacto pleno. Lo practican hombres, mujeres y niños, así como policías, militares y profesionales de seguridad.</span></p>
+</div>
+<ul class="tech">
+<li><span lang="pt">Saídas de pegadas</span><span lang="en">Escapes from grabs</span><span lang="es">Salidas de agarres</span></li>
+<li><span lang="pt">Bloqueios, socos e chutes</span><span lang="en">Blocks, punches and kicks</span><span lang="es">Bloqueos, puñetazos y patadas</span></li>
+<li><span lang="pt">Projeções e quedas</span><span lang="en">Throws and takedowns</span><span lang="es">Proyecciones y derribos</span></li>
+<li><span lang="pt">Chaves e estrangulamentos</span><span lang="en">Joint locks and chokes</span><span lang="es">Llaves y estrangulaciones</span></li>
+<li><span lang="pt">Controle e imobilização</span><span lang="en">Control and holds</span><span lang="es">Control e inmovilización</span></li>
+<li><span lang="pt">Defesa contra armas e mais de um agressor</span><span lang="en">Defence against weapons and more than one attacker</span><span lang="es">Defensa contra armas y más de un agresor</span></li>
+</ul>
+<figure class="video"><a href="https://www.youtube.com/watch?v=wzQBrMlHY90" target="_blank" rel="noopener"><img src="video.webp" width="1280" height="716" loading="lazy" alt=""><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.5 11.1998V12.8002C9.5 14.3195 9.5 15.0791 9.95576 15.3862C10.4115 15.6932 11.0348 15.3535 12.2815 14.6741L13.7497 13.8738C15.2499 13.0562 16 12.6474 16 12C16 11.3526 15.2499 10.9438 13.7497 10.1262L12.2815 9.32594C11.0348 8.6465 10.4115 8.30678 9.95576 8.61382C9.5 8.92086 9.5 9.6805 9.5 11.1998Z"/></svg></span><span class="so"><span lang="pt">Assistir ao vídeo de Hokutoryu Ju-Jutsu no YouTube</span><span lang="en">Watch the Hokutoryu Ju-Jutsu video on YouTube</span><span lang="es">Ver el video de Hokutoryu Ju-Jutsu en YouTube</span></span></a></figure>
+<dialog id="cine" aria-label="Hokutoryu Ju-Jutsu"><button id="cine-x" class="glass" aria-label="Fechar / Close / Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9991 19L5 5.00098"/><path d="M19 5L5.00092 18.999"/></svg></button><div id="cine-v"></div></dialog>
+</div></section>
+
+<style>
+.line{margin-top:32px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:32px 24px}
+.line li{border-top:8px solid var(--accent);padding-top:16px}
+.line b{display:block;font:800 28px/32px Inter,Arial,sans-serif;margin-bottom:8px}
+.lead{display:grid;gap:16px}
+/* o Soke fica apoiado no pé da seção, ao lado do texto */
+#soke{position:relative;padding-block:0;overflow:hidden}
+.origem{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 12%;transition:filter 1.6s}
+.noite .origem{filter:brightness(.42)}
+.veu{position:absolute;inset:0;background:linear-gradient(90deg,var(--paper) 34%,color-mix(in srgb,var(--paper) 88%,transparent) 50%,color-mix(in srgb,var(--paper) 22%,transparent) 74%)}
+#soke .in{position:relative}
+#soke .in{display:grid;grid-template-columns:minmax(0,1fr) 456px;gap:56px;align-items:end}
+#soke .txt{padding-block:88px;align-self:center}
+.foto{position:relative;margin-top:56px}
+.foto img{position:relative;display:block;width:100%;height:auto}
+@media(max-width:1000px){#soke .in{grid-template-columns:minmax(0,1fr) 296px;gap:32px}#soke .txt{padding-block:56px}.line{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.origem{top:auto;bottom:0;height:656px;object-position:74% 0}.veu{background:linear-gradient(var(--paper) calc(100% - 640px),color-mix(in srgb,var(--paper) 70%,transparent) calc(100% - 500px),color-mix(in srgb,var(--paper) 18%,transparent) calc(100% - 300px))}#soke .in{grid-template-columns:minmax(0,1fr);gap:0}#soke .txt{padding-bottom:0}.foto{max-width:344px;margin:32px auto 0}}
+</style>
+<section class="band" id="soke"><img class="origem" src="finlandia.jpg" alt="" loading="lazy"><div class="veu"></div><div class="in"><div class="txt">
+<div class="lead"><h2>Soke Auvo Niiniketo</h2>
+<p><span lang="pt">Fundador do Hokutoryu, 10º Dan, chamado na Finlândia de pai do <span class="nb">ju-jutsu</span> finlandês. O título de Soke pertence a uma única pessoa no estilo em todo o mundo. Tudo o que se ensina aqui vem dele.</span><span lang="en">Founder of Hokutoryu, 10th Dan, known in Finland as the father of Finnish <span class="nb">ju-jutsu</span>. Only one person in the style holds the title of Soke worldwide. Everything taught here comes from him.</span><span lang="es">Fundador de Hokutoryu, 10.º Dan, conocido en Finlandia como el padre del <span class="nb">ju-jutsu</span> finlandés. El título de Soke pertenece a una sola persona del estilo en todo el mundo. Todo lo que se enseña aquí viene de él.</span></p></div>
+<ol class="line">
+<li><b>1977</b><span lang="pt">Dá o primeiro curso de <span class="nb">ju-jutsu</span> em Helsinque e funda o Helsingin <span class="nb">ju-jutsuklubi</span>.</span><span lang="en">Teaches his first <span class="nb">ju-jutsu</span> course in Helsinki and founds Helsingin <span class="nb">ju-jutsuklubi</span>.</span><span lang="es">Imparte su primer curso de <span class="nb">ju-jutsu</span> en Helsinki y funda el Helsingin <span class="nb">ju-jutsuklubi</span>.</span></li>
+<li><b>1978</b><span lang="pt">Une-se aos mestres ingleses Richard Morris e Robert Clark e inicia uma longa colaboração.</span><span lang="en">Joins forces with the English masters Richard Morris and Robert Clark and begins a long collaboration.</span><span lang="es">Se une a los maestros ingleses Richard Morris y Robert Clark e inicia una larga colaboración.</span></li>
+<li><b>1979</b><span lang="pt">Recebe o 1º Dan de Clark e Morris. No mesmo ano, é campeão finlandês de karatê no peso pesado.</span><span lang="en">Receives his 1st Dan from Clark and Morris. The same year, he is Finnish heavyweight karate champion.</span><span lang="es">Recibe el 1.er Dan de Clark y Morris. Ese mismo año es campeón finlandés de karate en peso pesado.</span></li>
+<li><b>2014</b><span lang="pt">Recebe o 10º Dan, com diploma assinado por representantes de grandes estilos de <span class="nb">ju-jutsu</span>.</span><span lang="en">Receives his 10th Dan, with a diploma signed by representatives of major <span class="nb">ju-jutsu</span> styles.</span><span lang="es">Recibe el 10.º Dan, con un diploma firmado por representantes de grandes estilos de <span class="nb">ju-jutsu</span>.</span></li>
+</ol>
+</div>
+<div class="foto"><img src="soke.webp" width="1188" height="1763" loading="lazy" alt="Soke Auvo Niiniketo de quimono preto, em guarda, com o emblema do Hokutoryu no peito. Soke Auvo Niiniketo in a black uniform, on guard, with the Hokutoryu badge on his chest."></div>
+</div></section>
+
+<style>
+#faixas{background:var(--alt)}
+.noite .fx-b{stroke:#ffffff80}
+.progs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px;margin-top:32px}
+.sub{display:grid;gap:8px;align-content:start}
+.belts{margin:16px 0 0}
+.belts>li{box-shadow:inset 0 -1px color-mix(in srgb,currentColor 24%,transparent)}
+.linha{display:grid;grid-template-columns:184px minmax(0,1fr) 24px;gap:24px;align-items:center;height:64px;font-weight:600;list-style:none}
+summary.linha{cursor:pointer}summary::-webkit-details-marker{display:none}summary:focus-visible{outline:3px solid currentColor}
+.linha .fx{display:block;width:100%;height:40px}
+.linha svg:not(.fx){width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}details[open] .linha svg:not(.fx){transform:rotate(180deg)}
+.guia{background:var(--paper);padding:16px;margin:0 0 16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.guia b{display:block;font-weight:800;font-size:28px;line-height:32px;white-space:nowrap}.guia .num>span{font-size:13px;line-height:16px;color:var(--soft);display:block}
+.guia .txt{display:grid;gap:8px;grid-column:1/-1}.guia a{font-weight:600}
+.mais{margin-top:24px}
+@media(min-width:1000px){.progs .sub{min-height:112px}}
+@media(max-width:999px){.progs{grid-template-columns:minmax(0,1fr)}}
+.belts small{font-size:13px;line-height:16px;font-weight:400;color:var(--soft)}
+@media(max-width:520px){.linha{grid-template-columns:104px minmax(0,1fr) 24px;gap:16px;height:56px}.linha .fx{height:24px}.guia{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,1fr);gap:16px 8px}}
+</style>
+<section class="band" id="faixas"><div class="in">
+<div class="lead"><h2><span lang="pt">Da faixa branca à preta, o programa da sede</span><span lang="en">From white belt to black, the headquarters syllabus</span><span lang="es">Del cinturón blanco al negro, el programa de la sede</span></h2>
+<p><span lang="pt">Seis graus de aluno, chamados kyu, preparam para os graus de mestre, do 1º ao 10º Dan.</span><span lang="en">Six student grades, called kyu, lead to the master grades, from 1st to 10th Dan.</span><span lang="es">Seis grados de alumno, llamados kyu, preparan para los grados de maestro, del 1.º al 10.º Dan.</span></p></div>
+<div class="progs">
+<div><div class="sub"><h3><span lang="pt">Programa regular, a partir de 15 anos</span><span lang="en">Regular syllabus, from age 15</span><span lang="es">Programa regular, a partir de 15 años</span></h3>
+<p><span lang="pt">Da branca à marrom são, no mínimo, 44 meses de treino e 360 aulas registradas. Toque em uma faixa para ver o que ela pede.</span><span lang="en">From white to brown it takes at least 44 months of training and 360 recorded lessons. Tap a belt to see what it asks for.</span><span lang="es">Del blanco al marrón se necesitan al menos 44 meses de entrenamiento y 360 clases registradas. Toca un cinturón para ver qué exige.</span></p></div>
+<ol class="belts" id="belts"></ol></div>
+<div><div class="sub"><h3><span lang="pt">Programa júnior, de 7 a 14 anos</span><span lang="en">Junior syllabus, ages 7 to 14</span><span lang="es">Programa júnior, de 7 a 14 años</span></h3>
+<p><span lang="pt">Graus próprios, os mon, sem estrangulamentos, chaves de pescoço e coluna ou técnicas com armas. Cada criança tem um cartão com 30 desafios de movimento.</span><span lang="en">Their own grades, called mon, with no chokes, neck or spine locks, or weapon techniques. Each child has a card with 30 movement challenges.</span><span lang="es">Grados propios, los mon, sin estrangulaciones, llaves de cuello y columna ni técnicas con armas. Cada niño tiene una tarjeta con 30 desafíos de movimiento.</span></p></div>
+<ol class="belts" id="jr"></ol>
+<p class="mais"><span lang="pt">A passagem para os adultos começa a ser preparada aos 14 anos e acontece aos 15: o 5º mon vira 5º kyu, e do 4º mon em diante o aluno entra no 4º kyu.</span><span lang="en">The move to the adult grades is prepared from age 14 and happens at 15: 5th mon becomes 5th kyu, and students at 4th mon or above enter at 4th kyu.</span><span lang="es">El paso a los adultos se empieza a preparar a los 14 años y ocurre a los 15: el 5.º mon pasa a 5.º kyu, y desde el 4.º mon el alumno entra en el 4.º kyu.</span></p></div>
+</div>
+<p class="mais"><span lang="pt">Este guia é um resumo da Hokutoryu Brasil. Para o exame, valem as <a href="https://hokutoryu.com/en/belt-techniques/">fichas oficiais da sede</a>.</span><span lang="en">This guide is a summary by Hokutoryu Brasil. For the exam, the <a href="https://hokutoryu.com/en/belt-techniques/">official headquarters sheets</a> apply.</span><span lang="es">Esta guía es un resumen de Hokutoryu Brasil. Para el examen valen las <a href="https://hokutoryu.com/en/belt-techniques/">fichas oficiales de la sede</a>.</span></p>
+</div></section>
+
+<style>
+.noite{--edge2:#eaae1e}
+#brasil{background:var(--hot);color:#fff}
+#brasil .two>div{display:grid;gap:16px;align-content:start}
+.do{display:grid;grid-auto-rows:1fr;gap:24px;align-content:start}
+.do li{box-shadow:inset 0 2px var(--edge2,#fff);padding-top:16px}.do h3{margin-bottom:8px}
+</style>
+<section class="band" id="brasil"><div class="in two">
+<div>
+<h2><span lang="pt">O Brasil já tem Hokutoryu</span><span lang="en">Hokutoryu is already in Brazil</span><span lang="es">Brasil ya tiene Hokutoryu</span></h2>
+<p><span lang="pt">Luiz Felipe Villar representa o Hokutoryu Ju-Jutsu no Brasil. Estudou na Finlândia com Soke Niiniketo e há anos ensina o estilo aos seus alunos no Rio de Janeiro, separado do jiu-jitsu.</span><span lang="en">Luiz Felipe Villar represents Hokutoryu Ju-Jutsu in Brazil. He studied in Finland with Soke Niiniketo and has taught the style to his students in Rio de Janeiro for years, separately from Brazilian jiu-jitsu.</span><span lang="es">Luiz Felipe Villar representa a Hokutoryu Ju-Jutsu en Brasil. Estudió en Finlandia con Soke Niiniketo y desde hace años enseña el estilo a sus alumnos en Río de Janeiro, separado del jiu-jitsu brasileño.</span></p>
+<p><span lang="pt">Com passagem nas Operações Especiais do Corpo de Fuzileiros Navais, é faixa coral de 7º grau em jiu-jitsu e graduado em judô e outras artes marciais. Já deu instrução de defesa pessoal para instituições policiais e militares no país.</span><span lang="en">He served in Special Operations in the Brazilian Marine Corps, holds a 7th degree coral belt in Brazilian jiu-jitsu, and has ranks in judo and other martial arts. He has taught self-defence to police and military institutions in the country.</span><span lang="es">Con paso por las Operaciones Especiales del Cuerpo de Infantería de Marina de Brasil, es cinturón coral de 7.º grado en jiu-jitsu brasileño y tiene grados en judo y otras artes marciales. Ha dado instrucción de defensa personal a instituciones policiales y militares del país.</span></p>
+</div>
+<ul class="do">
+<li><h3><span lang="pt">Novos professores</span><span lang="en">New instructors</span><span lang="es">Nuevos profesores</span></h3><p><span lang="pt">A formação de professores já começou, para que o estilo cresça no país com quem o conhece por dentro.</span><span lang="en">Instructor training is under way, so the style can grow in the country through people who know it from the inside.</span><span lang="es">La formación de profesores ya empezó, para que el estilo crezca en el país con quienes lo conocen por dentro.</span></p></li>
+<li><h3><span lang="pt">Fidelidade à sede</span><span lang="en">Loyalty to headquarters</span><span lang="es">Fidelidad a la sede</span></h3><p><span lang="pt">Programa, etiqueta e critérios de exame seguem o que a sede em Helsinque define.</span><span lang="en">Syllabus, etiquette and examination standards follow what headquarters in Helsinki sets.</span><span lang="es">El programa, la etiqueta y los criterios de examen siguen lo que define la sede en Helsinki.</span></p></li>
+</ul>
+</div></section>
+
+<style>
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));grid-auto-rows:1fr;gap:32px 24px;margin-top:32px}
+.ways div{display:grid;gap:8px;align-content:start;border-top:8px solid var(--rule);padding-top:16px}
+.ways small{font-size:13px;line-height:24px;color:var(--soft)}
+footer{background:var(--page);color:#fff;padding-block:56px}
+footer .two>div{display:grid;gap:8px;align-content:start}footer a{padding-block:8px}
+footer strong{font:800 28px/32px Inter,Arial,sans-serif}
+</style>
+<section class="band" id="treinar"><div class="in">
+<h2><span lang="pt">Três formas de começar</span><span lang="en">Three ways to start</span><span lang="es">Tres formas de empezar</span></h2>
+<div class="ways">
+<div><h3><span lang="pt">Seminários de defesa pessoal</span><span lang="en">Self-defence seminars</span><span lang="es">Seminarios de defensa personal</span></h3><p><span lang="pt">Quatro encontros introdutórios, abertos a quem nunca treinou.</span><span lang="en">Four introductory sessions, open to people who have never trained.</span><span lang="es">Cuatro encuentros introductorios, abiertos a quien nunca ha entrenado.</span></p><small><span lang="pt">Datas a anunciar</span><span lang="en">Dates to be announced</span><span lang="es">Fechas por anunciar</span></small></div>
+<div><h3><span lang="pt">Turma de Hokutoryu</span><span lang="en">Hokutoryu classes</span><span lang="es">Clases de Hokutoryu</span></h3><p><span lang="pt">Treino contínuo no programa de faixas, da branca à preta.</span><span lang="en">Continuous training through the belt syllabus, from white to black.</span><span lang="es">Entrenamiento continuo en el programa de cinturones, del blanco al negro.</span></p><small><span lang="pt">Rio de Janeiro, horários sob consulta</span><span lang="en">Rio de Janeiro, times on request</span><span lang="es">Río de Janeiro, horarios a consultar</span></small></div>
+<div><h3><span lang="pt">Formação de professores</span><span lang="en">Instructor training</span><span lang="es">Formación de profesores</span></h3><p><span lang="pt">Para professores e instrutores de artes marciais que querem se aprofundar no <span class="nb">Ju-Jutsu</span> da Hokutoryu.</span><span lang="en">For martial arts teachers and instructors who want to go deeper into Hokutoryu <span class="nb">Ju-Jutsu</span>.</span><span lang="es">Para profesores e instructores de artes marciales que quieren profundizar en el <span class="nb">Ju-Jutsu</span> de Hokutoryu.</span></p><small><span lang="pt">Ingresso por conversa com o representante</span><span lang="en">Entry after a talk with the representative</span><span lang="es">Ingreso tras una conversación con el representante</span></small></div>
+</div>
+</div></section>
+<footer><div class="in two">
+<div><strong>Hokutoryu Brasil</strong><span>Rio de Janeiro, Brasil</span><span><span lang="pt">E-mail e WhatsApp: em breve</span><span lang="en">E-mail and WhatsApp: coming soon</span><span lang="es">Correo electrónico y WhatsApp: próximamente</span></span></div>
+<div><strong><span lang="pt">Sede mundial</span><span lang="en">World headquarters</span><span lang="es">Sede mundial</span></strong><span>Hokutoryu HQ, Tallberginkatu 1 D, 00180 Helsinki</span><a href="https://hokutoryu.com/en/">hokutoryu.com</a></div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const B=[['#fff','Branca','White','6º <small>kyu</small>','6th <small>kyu</small>'],['#f5cf1d','Amarela','Yellow','5º <small>kyu</small>','5th <small>kyu</small>'],['#ee7a1a','Laranja','Orange','4º <small>kyu</small>','4th <small>kyu</small>'],['#1c8a3c','Verde','Green','3º <small>kyu</small>','3rd <small>kyu</small>'],['#1c4fb8','Azul','Blue','2º <small>kyu</small>','2nd <small>kyu</small>'],['#74421b','Marrom','Brown','1º <small>kyu</small>','1st <small>kyu</small>'],['#150d0d','Preta','Black','1º a 10º <small>Dan</small>','1st to 10th <small>Dan</small>']];
+const PDF='https://hokutoryu.com/wp-content/uploads/2025/03/';
+const G={
+5:{m:['2 a 3','2 to 3','2 a 3'],a:['20 a 25','20 to 25','20 a 25'],s:0,f:'5-kyu-Yellow-belt_2025.pdf',
+ n:['A base de tudo: etiqueta do dojo, postura, quedas, bloqueios, os primeiros golpes e imobilizações no chão. O aluno já aprende a se soltar de pegadas e a se defender de soco, chute e bastão.','The foundation: dojo etiquette, stance, break falls, blocks, first strikes and ground holds. Students already learn to escape grabs and to defend against a punch, a kick and a baton.','La base de todo: etiqueta del dojo, postura, caídas, bloqueos, los primeros golpes e inmovilizaciones en el suelo. El alumno ya aprende a soltarse de agarres y a defenderse de puñetazo, patada y bastón.'],
+ p:['Randori introdutório.','Introductory randori.','Randori introductorio.']},
+4:{m:['6','6','6'],a:['40','40','40'],s:1,f:'4-kyu-Orange-belt_2025.pdf',
+ n:['Entram as chaves de articulação, a primeira projeção e a defesa contra faca. A defesa no chão ganha bem mais espaço.','Joint locks, the first throw and knife defence come in. Defence on the ground gets much more room.','Entran las llaves articulares, la primera proyección y la defensa contra cuchillo. La defensa en el suelo gana mucho más espacio.'],
+ p:['Randori em quatro frentes: golpes, projeções, chão e saídas.','Randori on four fronts: striking, throwing, ground and escapes.','Randori en cuatro frentes: golpes, proyecciones, suelo y salidas.']},
+3:{m:['12','12','12'],a:['100','100','100'],s:2,f:'3-kyu-Green-belt_2025.pdf',
+ n:['Os estrangulamentos entram no programa e o repertório de projeções cresce. A partir daqui, coragem e espírito de luta também contam para a aprovação.','Chokes join the syllabus and the range of throws grows. From here on, courage and fighting spirit also count towards approval.','Las estrangulaciones entran en el programa y crece el repertorio de proyecciones. A partir de aquí, el valor y el espíritu de lucha también cuentan para la aprobación.'],
+ p:['Randori nas quatro frentes e a primeira luta de Hokutoryu.','Randori on the four fronts and the first Hokutoryu fight.','Randori en los cuatro frentes y el primer combate de Hokutoryu.']},
+2:{m:['12','12','12'],a:['100','100','100'],s:5,f:'2-kyu-Blue-belt_2025.pdf',
+ n:['O que já se sabe passa a ser feito em movimento e em combinação. Entram chutes com giro, o uso do bastão para bloquear e a condução de uma pessoa imobilizada.','What is already known is now done on the move and in combination. Spinning kicks, blocking with a baton and escorting a restrained person come in.','Lo que ya se sabe pasa a hacerse en movimiento y en combinación. Entran las patadas con giro, el uso del bastón para bloquear y la conducción de una persona inmovilizada.'],
+ p:['Randori também com bastão e luta de Hokutoryu.','Randori with a baton as well, and a Hokutoryu fight.','Randori también con bastón y combate de Hokutoryu.']},
+1:{m:['12','12','12'],a:['100','100','100'],s:7,f:'1-kyu-Brown-belt_2025.pdf',
+ n:['O aluno passa a auxiliar nas aulas e precisa conhecer os princípios de ensino. Na técnica, projeta com uma só mão, dos dois lados, e amplia a defesa contra golpes.','Students start assisting in class and must know the principles of coaching. Technically, they throw one-handed on both sides and widen their defence against strikes.','El alumno empieza a ayudar en las clases y debe conocer los principios de enseñanza. En la técnica, proyecta con una sola mano, por ambos lados, y amplía la defensa contra golpes.'],
+ p:['Sete formas de randori, incluindo bastão e faca, e luta de Hokutoryu.','Seven forms of randori, including baton and knife, and a Hokutoryu fight.','Siete formas de randori, incluidos bastón y cuchillo, y combate de Hokutoryu.']}};
+const FI='https://hokutoryu.com/wp-content/uploads/2025/10/';
+const camp=['De preferência, o exame acontece em um camp nacional.','The exam is preferably held at a national camp.','De preferencia, el examen se hace en un camp nacional.'],listras=['Pede também duas listras na faixa, dadas por técnica ou por atitude.','It also asks for two stripes on the belt, given for technique or attitude.','Pide también dos franjas en el cinturón, dadas por técnica o por actitud.'];
+const JR={5:{a:['20 a 25','20 to 25','20 a 25'],d:8,q:[1,10],x:[listras],f:'5mon_keltainen_2025.pdf'},
+4:{m:['6 a 8','6 to 8','6 a 8'],a:['40','40','40'],d:10,q:[6,20],x:[listras,camp],f:'4mon_oranssi_2025.pdf'},
+3:{m:['12','12','12'],a:['60','60','60'],d:10,q:[11,25],x:[listras,camp],f:'3mon_vihrea_2025.pdf'},
+2:{m:['12','12','12'],a:['70','70','70'],d:8,q:[16,30],x:[listras,['Exige um camp nacional, onde o exame acontece, com randori e luta de Hokutoryu.','It requires one national camp, where the exam is held, with randori and a Hokutoryu fight.','Exige un camp nacional, donde se hace el examen, con randori y combate de Hokutoryu.']],f:'2mon_sininen_2025.pdf'},
+1:{m:['12','12','12'],a:['80','80','80'],d:20,q:[1,30],x:[['Exige três camps nacionais, contando o do exame, com randori e luta de Hokutoryu.','It requires three national camps, including the one with the exam, with randori and a Hokutoryu fight.','Exige tres camps nacionales, contando el del examen, con randori y combate de Hokutoryu.']],f:'1mon_ruskea_2025.pdf'}};
+const T=(p,e,x)=>`<span lang="pt">${p}</span><span lang="en">${e}</span><span lang="es">${x}</span>`;
+const COR={Branca:'Blanco',Amarela:'Amarillo',Laranja:'Naranja',Verde:'Verde',Azul:'Azul',Marrom:'Marrón',Preta:'Negro'};
+const num=(v,t)=>`<div class="num"><b>${v}</b>${T(...t)}</div>`,ANT=['meses na faixa anterior','months on the previous belt','meses en el cinturón anterior'];
+const guia=(n,x,u,f)=>`<div class="guia">${n.join('')}<div class="txt">${x.map(t=>`<p>${T(...t)}</p>`).join('')}<a href="${u}">${T(...f)}</a></div></div>`;
+const seta='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',abre=(grupo,l,g)=>`<li><details name="${grupo}"><summary class="linha">${l}${seta}</summary>${g}</details></li>`;
+// Ponta de faixa lisa: tecido com costura e corte ondulado
+const faixa=(c,listra)=>{const esc=/#1c|#74|#15/.test(c),p='M1 1H232c-5 5 2 11 2 18 0 9-8 13-5 21 1 3 3 5 4 8H1z';
+  return `<svg class="fx" viewBox="0 0 240 54" preserveAspectRatio="xMinYMid" aria-hidden="true"><path d="${p}" transform="translate(3 4)" fill="#000" opacity=".18"/><path class="fx-b" d="${p}" fill="${c}" stroke="#150d0d" stroke-width="1.2"/>${listra?`<path d="M1.600 16H233.700c.4 6-3 10-4.300 17H1.600z" fill="${listra}"/>`:''}<path d="M2 7H230M2 42H227" stroke="${esc?'#fff':'#000'}" stroke-opacity=".38" stroke-dasharray="6 3" fill="none"/></svg>`};
+$('belts').innerHTML=B.map(([c,p,e,k,n],i)=>{const g=G[6-i],l=`${faixa(c)}<span>${T(p+', '+k,e+', '+n,COR[p]+', '+k.replaceAll('º','.º'))}</span>`;
+  return g?abre('kyu',l,guia([num(T(...g.m),ANT),num(T(...g.a),['aulas registradas','recorded lessons','clases registradas']),num(g.s,['seminários nacionais','national seminars','seminarios nacionales'])],[g.n,g.p],PDF+g.f,['Ficha oficial da sede, em inglês (PDF)','Official headquarters sheet (PDF)','Ficha oficial de la sede, en inglés (PDF)'])):`<li class="linha">${l}</li>`}).join('');
+$('jr').innerHTML=[5,4,3,2,1].map(k=>{const g=JR[k],[c,p,e]=B[6-k],o={1:'1st',2:'2nd',3:'3rd'}[k]||k+'th';
+  return abre('mon',`${faixa('#fff',c)}<span>${T(`${p}, ${k}º <small>mon</small>`,`${e}, ${o} <small>mon</small>`,`${COR[p]}, ${k}.º <small>mon</small>`)}</span>`,guia([g.m?num(T(...g.m),ANT):'',num(T(...g.a),['treinos registrados','recorded sessions','entrenamientos registrados']),num(g.d,['desafios do cartão','card challenges','desafíos de la tarjeta'])],[[`Os desafios saem dos números ${g.q[0]} a ${g.q[1]} do cartão. `+g.x.map(t=>t[0]).join(' '),`The challenges come from numbers ${g.q[0]} to ${g.q[1]} on the card. `+g.x.map(t=>t[1]).join(' '),`Los desafíos salen de los números ${g.q[0]} a ${g.q[1]} de la tarjeta. `+g.x.map(t=>t[2]).join(' ')]],FI+g.f,['Ficha oficial da sede, em finlandês (PDF)','Official headquarters sheet, in Finnish (PDF)','Ficha oficial de la sede, en finlandés (PDF)']))}).join('');
+// Idioma: o do link (#pt, #es, #en), o último escolhido ou o do navegador; para os demais, inglês
+const NOME={pt:'Português',es:'Español',en:'English'},bl=$('b-lang'),ml=$('m-lang'),op=[...ml.children];
+const set=l=>{const c=document.documentElement;c.classList.remove('pt','es','en');c.classList.add(l);c.lang=l==='pt'?'pt-BR':l;
+  bl.setAttribute('aria-label',({pt:'Idioma: ',es:'Idioma: ',en:'Language: '})[l]+NOME[l]);op.forEach(b=>b.setAttribute('aria-checked',b.dataset.l===l))};
+const abreMenu=a=>{ml.hidden=!a;bl.setAttribute('aria-expanded',a);if(a)(op.find(b=>b.getAttribute('aria-checked')==='true')||op[0]).focus()};
+bl.onclick=()=>abreMenu(ml.hidden);
+op.forEach((b,i)=>{b.onclick=()=>{set(b.dataset.l);try{localStorage.setItem('idioma',b.dataset.l)}catch{}abreMenu(false);bl.focus()};
+  b.onkeydown=e=>{const d={ArrowDown:1,ArrowUp:-1}[e.key];if(d){e.preventDefault();op[(i+d+3)%3].focus()}}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ml.hidden){abreMenu(false);bl.focus()}});
+document.addEventListener('pointerdown',e=>{if(!ml.hidden&&!e.target.closest('.lang'))abreMenu(false)});
+const doLink=()=>{const l=location.hash.slice(1);if(NOME[l]){set(l);return true}};
+if(!doLink()){let l;try{l=localStorage.getItem('idioma')}catch{}l=NOME[l]?l:(navigator.language||'pt').slice(0,2);set(NOME[l]?l:'en')}
+addEventListener('hashchange',doLink);
+// Vídeo em modal. Dentro de outra página (prévia do Claude) o player do YouTube é bloqueado, e o link abre o YouTube
+const cine=$('cine'),cv=$('cine-v');
+document.querySelector('.video a').onclick=e=>{if(window.self!==window.top||e.ctrlKey||e.metaKey||e.shiftKey||!cine.showModal)return;e.preventDefault();
+  const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/wzQBrMlHY90?autoplay=1&rel=0&playsinline=1&hl='+document.documentElement.lang;
+  f.title='Hokutoryu Ju-Jutsu';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+  cv.replaceChildren(f);cine.showModal()};
+$('cine-x').onclick=()=>cine.close();cine.onclick=e=>{if(e.target===cine)cine.close()};cine.onclose=()=>cv.replaceChildren();
+let vez=0;
+const mostra=async f=>{const v=++vez,m=document.querySelector('.f-'+f);
+  if(!m.src){m.src=m.dataset.src;try{await m.decode()}catch{}}
+  if(v===vez)Dia.aplica(f)};
+const hora=()=>mostra(Dia.fase(Date.now()));
+hora();setInterval(hora,6e4);document.addEventListener('visibilitychange',hora);
+const top=()=>document.documentElement.classList.toggle('solid',scrollY>8);
+top();addEventListener('scroll',top,{passive:true});
+}
+</script>
+</body>
+</html>
